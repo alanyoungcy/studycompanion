@@ -1,0 +1,10 @@
+faster-whisper>=1.1.0
+numpy>=1.26.0
+python-dotenv>=1.0.1
+sounddevice>=0.5.1
+streamlit>=1.39.0
+requests>=2.31.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+openai-whisper>=20240930
